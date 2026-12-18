@@ -21740,8 +21740,8 @@
     "price": 97.0
   },
   "oguzhandoganusa@gmail.com_MCO_2027-02-05_2027-02-08": {
-    "date": "2026-12-01",
-    "price": 80.0
+    "date": "2026-12-18",
+    "price": 91.0
   },
   "oguzhandoganusa@gmail.com_MCO_2027-02-05_2027-02-10": {
     "date": "2026-12-01",
@@ -21756,8 +21756,8 @@
     "price": 97.0
   },
   "fsaadetyildirim@gmail.com_MCO_2027-02-05_2027-02-08": {
-    "date": "2026-12-01",
-    "price": 80.0
+    "date": "2026-12-18",
+    "price": 91.0
   },
   "fsaadetyildirim@gmail.com_MCO_2027-02-05_2027-02-10": {
     "date": "2026-12-01",
@@ -21868,8 +21868,8 @@
     "price": 184.0
   },
   "ozzydoganjunk@gmail.com_MCO_2027-02-05_2027-02-08": {
-    "date": "2026-12-15",
-    "price": 124.0
+    "date": "2026-12-18",
+    "price": 91.0
   },
   "ozzydoganjunk@gmail.com_MCO_2027-02-05_2027-02-07": {
     "date": "2026-12-03",
@@ -21936,8 +21936,8 @@
     "price": 97.0
   },
   "cerennnsimsek@gmail.com_MCO_2027-02-05_2027-02-08": {
-    "date": "2026-12-01",
-    "price": 80.0
+    "date": "2026-12-18",
+    "price": 91.0
   },
   "cerennnsimsek@gmail.com_MCO_2027-02-05_2027-02-10": {
     "date": "2026-12-01",
@@ -25058,5 +25058,9 @@
   "buluthsyn10@gmail.com_FLL_2027-02-19_2027-02-23": {
     "date": "2026-12-16",
     "price": 43.0
+  },
+  "ozzydoganjunk@gmail.com_DFW_2027-01-04_2027-01-10": {
+    "date": "2026-12-18",
+    "price": 193.0
   }
 }
